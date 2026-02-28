@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "featured-paris",
+      "description": "Eiffel Tower in Paris",
+      "imageUrl": "https://picsum.photos/seed/paris/800/600",
+      "imageHint": "paris eiffel"
+    },
+    {
+      "id": "featured-tokyo",
+      "description": "Shibuya Crossing in Tokyo",
+      "imageUrl": "https://picsum.photos/seed/tokyo/800/600",
+      "imageHint": "tokyo city"
+    },
+    {
+      "id": "featured-london",
+      "description": "Big Ben in London",
+      "imageUrl": "https://picsum.photos/seed/london/800/600",
+      "imageHint": "london city"
+    },
+    {
+      "id": "airline-sky-high",
+      "description": "SkyHigh Airlines Logo",
+      "imageUrl": "https://picsum.photos/seed/sky/100/100",
+      "imageHint": "airplane wing"
+    }
+  ]
+}
